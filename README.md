@@ -2,7 +2,7 @@
 
 I'm Jose — Industrial Engineer from Chile, currently in Berlin building AI-native software.
 
-**Day role:** S/4HANA Implementation Expert at **BASF** (R/3 → S/4HANA migration across Spain, Ukraine and Poland) and EMEA Revenue Recognition process owner across three legal entities (€1.1B combined annual sales).
+**Day role:** S/4HANA Implementation Expert at **BASF** (R/3 → S/4HANA migration across Spain, Ukraine and Poland), process owner for EMEA Revenue Recognition across all EMEA companies, and lead for Finance & Controlling across three legal entities (€1.1B combined annual sales).
 
 **After hours:** Co-founder of [**Innercore**](https://innercore.ai) (applied-AI product company serving the Chilean Navy and 7 other public-sector clients) and [**Oxidelabs**](https://oxidelabs.cl) (AI-driven automation consultancy).
 
