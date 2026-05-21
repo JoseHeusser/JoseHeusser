@@ -14,6 +14,7 @@ I'm Jose — Industrial Engineer from Chile, currently in Berlin building AI-nat
 
 | Project | What it is |
 |---|---|
+| 🗺️ [**marketpulse-berlin**](https://github.com/JoseHeusser/marketpulse-berlin) | Interactive choropleth of Berlin's 12 Bezirke with real-estate & demographic data. Next.js + MapLibre, no backend. [Live](https://marketpulse-berlin.vercel.app). |
 | 🏢 [**bnbtracker**](https://github.com/JoseHeusser/bnbtracker) | Compliance tracker for the German federal BNB sustainability certification system — domain modeling, Supabase schema, and 13 interactive UI mockups. [Live demo](https://bnbtracker-roan.vercel.app). |
 | 📄 [**contractia**](https://github.com/JoseHeusser/contractia) | AI platform that explains Chilean health insurance (Isapres) contracts in plain language, with citations to the source PDF. Next.js + Supabase. [Live](https://contractia-one.vercel.app). |
 | 🏘️ [**andreashof-breechen-estate**](https://github.com/JoseHeusser/andreashof-breechen-estate) | Property listing & reservation site for a German short-stay estate. TanStack Start + Cloudflare. [Live](https://andreashof-breechen-estate.vercel.app). |
@@ -28,7 +29,7 @@ I'm Jose — Industrial Engineer from Chile, currently in Berlin building AI-nat
 
 **Solution development:** `Next.js` · `Vite` · `FastAPI` · `Supabase` · `Vercel` · `scheduled jobs (cron)`
 
-**AI tooling:** `Claude Code` · `Cursor` · `Anthropic API` · `OpenAI API` · `Azure AI`
+**AI tooling:** `Claude Code` · `Cursor` · `Codex` · `Anthropic API` · `OpenAI API` · `Azure AI`
 
 ---
 
